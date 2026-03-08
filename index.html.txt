@@ -65,7 +65,7 @@ animation:float 6s linear infinite;
 
 <img src="https://media.tenor.com/kqjL17yufz4AAAAi/love-bear.gif" width="120">
 
-<h3>Will you be my Valentine Ayushi? ❤️</h3>
+<h3>Will you be mine forever and ever ? ❤️</h3>
 
 <button class="yes" onclick="yesClick()">Yes</button>
 
@@ -118,4 +118,5 @@ setInterval(createHeart,300);
 </script>
 
 </body>
+
 </html>
